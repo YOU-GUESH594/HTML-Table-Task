@@ -1,0 +1,53 @@
+/* descendent selector */
+/* div p */
+/* space */
+.container{
+    color: red;
+}
+/* child selector */
+/* div > p */
+/* >:direct child selector */
+.card > p{
+    color: green;
+}
+
+/* sibling selector */
+/* div > p */
+/* + : sibling selector */
+h1 + p{
+    color: brown;
+    font-size: 30px;
+}
+
+/* general sibling */
+h4 ~ p{
+    color: yellow;
+    font-size: 50px;
+}
+/* attributwe selector */
+/* selector {attributeName=value} */
+div[title="this is only thank you"]{
+    background-color: chartreuse;
+    padding: 10px 20px;
+}
+.container{
+    height: 500px;
+    width: 500px;
+    background-color: cadetblue;
+    border-radius: 50px;
+    box-shadow: 4px 4px 8px greenyellow;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s all;
+
+
+}
+.container:hover{
+    transform: perspective(800px) rotateY(180deg) scale(1.5);
+    font-size: 80px;
+    color: burlywood;
+    /* background-color: darkorange */
+    background: radial-gradient(circle, #ff3cff 30%, #3c3fff 50%, #3cffa1c1 100%);
+}

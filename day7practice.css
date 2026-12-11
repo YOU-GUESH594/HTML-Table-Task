@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+/* rgb */
+/* each value range is 0-255 */
+.box {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(255, 60, 255);
+}
+/* rgba */
+/* a(alpha, opacity) value range is 0-1 */
+.box1 {
+    height: 100px;
+    width: 100px;
+    background-color: rgba(255, 60, 255, 0.2);
+}
+/* hex value #RRGGBB */
+/* each R, G, B value range from 0-F */
+.box2 {
+    height: 100px;
+    width: 100px;
+    background-color: #3cffa1;
+}
+/* hex value with opacity #RRGGBBAA */
+/* A value range from 0-F */
+.box3 {
+    height: 100px;
+    width: 100px;
+    background-color: #3cffa1c1;
+}
+/* hsl (hue, saturation, lightness) */
+/* hue:0-360, saturation:0%-100%, lightness:0%-100% */
+.box4 {
+    height: 100px;
+    width: 100px;
+    background-color: hsl(297, 100%, 50%);
+}
+/* color gradient */
+/* linear-gradient */
+/* use background-image property for gradient */
+/* syntax: linear-gradient(direction, color1, color2, ...); */
+/* direction: to right, to left, to top, to bottom, to top right, to bottom left, etc. */
+.box5 {
+    height: 300px;
+    width: 300px;
+    background: linear-gradient(45deg, #ff3cff 30%, #3c3fff 50%, #3cffa1c1 100%);
+}
+/* radial gradient */
+.box6 {
+    height: 300px;
+    width: 300px;
+    background: radial-gradient(circle, #ff3cff 30%, #3c3fff 50%, #3cffa1c1 100%);
+}
+/* conic gradient */
+.box7 {
+    height: 300px;
+    width: 300px;
+    background: conic-gradient(from 90deg, #ff3cff, #3c3fff, #3cffa1c1, #ff3cff, #3c3fff, #3cffa1c1, #ff3cff);
+}               

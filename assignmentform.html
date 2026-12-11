@@ -1,0 +1,181 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Form</title>
+    <link rel="stylesheet" href="assignmentform.css">
+</head>
+<body>
+    <main class="form-card">
+        <header class="header">
+            <div class="sparkles left"><br></div>
+            <div class="cap-icon">🎓</div>
+            <div class="header-main">
+                <h1>Student Task Form</h1>
+                <p>HTML Forms Practice — Day 4 &amp; Day 5</p>
+            </div>
+            <div class="sparkles right">⌁<br>⌁</div>
+        </header>
+
+        <form id="student-form">
+            <section class="section">
+                <div class="section-title"><span class="title-icon">▣</span> Basic Inputs</div>
+
+                <div class="field-row">
+                    <label class="field-label" for="full-name"><span class="label-icon">♙</span><span>Full Name <span class="required">*</span></span></label>
+                    <div class="control">
+                        <input id="full-name" type="text" placeholder="Enter your full name" required>
+                    </div>
+                </div>
+
+                <div class="field-row">
+                    <label class="field-label" for="password"><span class="label-icon">♟</span><span>Password <span class="required">*</span></span></label>
+                    <div class="control password-wrap">
+                        <input id="password" type="password" placeholder="Enter a secure password" required>
+                        <span class="eye">◉</span>
+                        <span class="hint">Must be at least 6 characters</span>
+                    </div>
+                </div>
+
+                <div class="field-row">
+                    <label class="field-label" for="email"><span class="label-icon">✉</span><span>Email Address <span class="required">*</span></span></label>
+                    <div class="control">
+                        <input id="email" type="email" placeholder="example@gmail.com" required>
+                        <span class="hint">Enter a valid email address (e.g., example@email.com)</span>
+                    </div>
+                </div>
+
+                <div class="field-row">
+                    <label class="field-label" for="age"><span class="label-icon">#</span><span>Age</span></label>
+                    <div class="control">
+                        <input id="age" type="number" placeholder="Enter your age" min="0" max="120">
+                        <span class="hint">Age in numbers (e.g., 18, 20, 30)</span>
+                    </div>
+                </div>
+
+                <div class="field-row">
+                    <label class="field-label" for="phone"><span class="label-icon">⌕</span><span>Phone Number</span></label>
+                    <div class="control">
+                        <input id="phone" type="tel" placeholder="+977 98XXXXXXXX" pattern="[+0-9 ()-]+">
+                        <span class="hint">Enter a valid phone number (e.g., +977 98XXXXXXXX)</span>
+                    </div>
+                </div>
+
+                <div class="field-row">
+                    <label class="field-label" for="portfolio"><span class="label-icon">⌕</span><span>Portfolio URL</span></label>
+                    <div class="control">
+                        <input id="portfolio" type="url" placeholder="https://yourwebsite.com">
+                        <span class="hint">URL must start with https:// (e.g., https://yourwebsite.com)</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-title"><span class="title-icon">⚙</span> Advanced Form Elements</div>
+
+                <div class="field-row">
+                    <span class="field-label"><span class="label-icon">♙</span><span>Gender</span></span>
+                    <div class="choices">
+                        <label><input type="radio" name="gender" checked> Male</label>
+                        <label><input type="radio" name="gender"> Female</label>
+                        <label><input type="radio" name="gender"> Other</label>
+                    </div>
+                </div>
+
+                <div class="field-row">
+                    <span class="field-label"><span class="label-icon">▦</span><span>Skills</span></span>
+                    <div>
+                        <div class="choices">
+                            <label><input type="checkbox" checked> HTML</label>
+                            <label><input type="checkbox"> CSS</label>
+                            <label><input type="checkbox" checked> JavaScript</label>
+                        </div>
+                        <span class="hint">You can select one or more skills</span>
+                    </div>
+                </div>
+
+                <div class="field-row">
+                    <label class="field-label" for="course"><span class="label-icon">▤</span><span>Course Level</span></label>
+                    <div class="control">
+                        <select id="course">
+                            <option>Beginner</option>
+                            <option>Intermediate</option>
+                            <option>Advanced</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="field-row">
+                    <label class="field-label" for="about"><span class="label-icon">▤</span><span>About You</span></label>
+                    <div class="control">
+                        <textarea id="about" placeholder="Write a short introduction"></textarea>
+                        <span class="hint">Write 2–5 sentences about yourself (e.g., your interest, goals, etc.)</span>
+                    </div>
+                </div>
+
+                <div class="field-row upload-row">
+                    <label class="field-label" for="upload"><span class="label-icon">⇧</span><span>Upload Assignment</span></label>
+                    <div class="control">
+                        <input id="upload" class="hidden-input" type="file" accept=".png,.jpg,.jpeg,.pdf,.zip">
+                        <span class="hint">Upload your assignment file (e.g., html, pdf, zip)</span>
+                    </div>
+                </div>
+
+                <div class="field-row">
+                    <label class="field-label" for="hidden-code"><span class="label-icon">‹›</span><span>Hidden Input</span></label>
+                    <div class="control hidden-input">
+                        <code>Hidden: assignment_id = HTML-D4D5</code>
+                        <input id="hidden-code" type="hidden" value="assignment_id = HTML-D4D5">
+                        <span class="hint">This value is not with the form using a hidden input.</span>
+                    </div>
+                </div>
+
+                <div class="field-row">
+                    <label class="field-label" for="submission"><span class="label-icon">▣</span><span>Date of Submission</span></label>
+                    <div class="control">
+                        <input id="submission" type="date">
+                    </div>
+                </div>
+
+                <div class="field-row range-row">
+                    <label class="field-label" for="satisfaction"><span class="label-icon">☆</span><span>Satisfaction Level</span></label>
+                    <div class="control">
+                        <div class="range-line">
+                            <input id="satisfaction" type="range" min="0" max="10" value="7">
+                            <output class="range-value" id="range-output">7 / 10</output>
+                        </div>
+                        <span class="hint">Rate your satisfaction from 1 (lowest) to 10 (highest)</span>
+                    </div>
+                </div>
+
+                <div class="field-row color-row">
+                    <label class="field-label" for="theme"><span class="label-icon">◉</span><span>Favorite Theme Color</span></label>
+                    <div class="control color-control">
+                        <input id="theme" type="color" value="#6955f5">
+                        <span class="hint">(Choose a color you like for a website theme.)</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <div class="section-title"><span class="title-icon">⚑</span> Form Buttons</div>
+                <div class="actions">
+                    <button class="submit" type="submit"><span>✈</span>Submit</button>
+                    <button class="reset" type="reset"><span>↻</span>Reset</button>
+                    <button class="other" type="button"><span>⌁</span>Button</button>
+                </div>
+            </section>
+        </form>
+    </main>
+
+    <script>
+        const range = document.getElementById("satisfaction");
+        const rangeOutput = document.getElementById("range-output");
+
+        range.addEventListener("input", function () {
+            rangeOutput.textContent = range.value + " / 10";
+        });
+    </script>
+</body>
+</html>
