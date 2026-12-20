@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding : 5px;
+            margin : 0;
+            
+        }
+        nav {
+            display: flex;
+            justify-content: space-around;
+            background-color: navy;
+            color : white;
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: space-evenly;
+            list-style-type: none;
+            gap:1.5rem;
+            padding : 10px;
+            /* margin : 10px; */
+        }
+
+        .navigation a {
+            text-decoration: none;
+            color : white;
+        }
+
+        .navigation a:hover{
+            color:aqua;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        main{
+            text-align: center;  
+            background-color: #e4f2f2; 
+            padding : 20px;
+        }
+        main .box{
+            border:1px white solid;
+            background-color: teal;
+            padding : 5px;
+            margin : 2px auto;
+            border-radius: 5px;
+            width: 200px;
+            
+        }
+        main .box:hover{
+            background-color:#526477;
+            
+        }
+       
+        .boxarea{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 60px;
+            padding-left:60px;
+            
+        }
+        .selector{
+            border: 1px solid gray;
+            border-radius: 12px;
+            min-height: 300px;
+            width: 250px;
+            margin: 10px 0;
+            padding: 20px;
+            background-color: white;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            box-shadow:0 4px 8px #526477;
+        }
+        .selector>.card-bottom{
+            margin-top:auto;
+            min-height: 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 10px;
+            color: teal;
+        }
+        .card-bottom a{
+            color: teal;
+        }
+        h3{
+            color: navy;
+        }
+        .numbox{
+            border: 1px none;
+            border-radius: 12px;
+            background-color: #e4f2f2;
+            width: 30px;
+            padding:10px;
+            text-align: center;
+        }
+        .boxarea .selector:hover{
+            border:2px solid teal;
+        }
+        .selector {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .learning{
+            border: 1px solid gray;
+            border-radius: 12px;
+            min-height: 10px;
+            width: 500px;
+            margin: 10px 0;
+            padding: 20px;
+            background-color: white;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            box-shadow:0 4px 8px #526477;
+            border-color:navy;
+        }
+        .learning2{
+            border: 1px solid gray;
+            border-radius: 12px;
+            min-height: 10px;
+            width: 500px;
+            margin: 10px 0;
+            padding: 20px;
+            background-color: rgba(158, 82, 82, 0.544);
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            box-shadow:0 4px 8px #526477;
+            border-color: brown;
+        }
+        footer{
+            border:1px none;
+            background-color: navy;
+            color:white;
+            justify-content: space-between;
+            min-height: 4px;
+            align-items: center;
+            display: flex;
+            padding:12px 20px;
+        }
+        .foot{
+            display: flex;
+            justify-content: end;
+            list-style-type: none;
+            padding : 0;
+        }
+        .foot a{
+            color: white;
+        }
+        .footer-brand{
+            display: flex;
+            flex-direction: column;
+        }
+
+
+    </style>
+
+</head>
+
+<body>
+    <nav>
+        <h1>LEARN/HUB</h1>
+        <ul class="navigation">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Courses</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+<main>
+    <h5 style="color: teal;">Build Your Future</h5>
+    <h1>Learn. Create. Grow</h1>
+    <p>Explore web development one step at a time. <br> Small lessons , big possibilities</p>
+    <div class="box">Explore Courses</div>
+</main>
+
+<h2>Featured Courses</h2>
+<p>Choose a topic and start learning</p>
+<div class="boxarea">
+        <div class="selector"><h3 class="numbox">01</h3>
+        <h3>CSS Selectors</h3>
+        <p>Target the right elements</p>
+        <ul>
+            <li>Classes and IDs</li>
+            <li>Combinators</li>
+            <hr>
+            
+        </ul>
+        <div class="card-bottom"><a href="#">View Course</a></div>
+        </div>
+    
+        <div class="selector"><h3 class="numbox">02</h3>
+            <h3>Text & Fonts</h3>
+            <p>Make content readable</p>
+            <ul>
+                <li>Web Fonts</li>
+                <li>Text Styling</li>
+                <hr>
+            </ul>
+            <div class="card-bottom">
+                <a href="#">View Course</a>
+                <b>RECOMMENDED</b>
+            </div>
+            
+        </div>
+        <div class="selector"><h3 class="numbox">03</h3>
+            <h3>Box Model</h3>
+            <p>Build beautiful cards.</p>
+            <ul>
+                <li>Spacing and borders</li>
+                <li>Visual effects</li>
+                <hr>
+            </ul>
+            <div class="card-bottom"><a href="#">View Course</a></div>
+    </div>
+    
+</div>
+<h2>Learning tips</h2>
+<p>Practice daily and keep your code organized.</p>
+<div class="boxarea">
+    <div class="learning">
+    <ol>
+        <li style="color:navy;"><b>Write clean Html</b></li>
+        <li>Test yout styles in the browser</li>
+    </ol>
+    </div>
+    <div class="learning2">
+    <b style="color:brown">Notice</b>
+    <p>Keep learning when its gets tricky</p>
+    </div>
+</div>
+<footer>
+    <div class="footer-brand">
+    <h2>LEARN/HUB</h2>
+    <p>Learn something new everyday</p>
+    </div>
+    <ul class="foot">
+        <li><a href='#'>About</a></li>/
+        <li><a href='#'>Help</a></li>/
+        <li><a href='#'>Contact</a></li>
+    </ul>
+</footer>
+
+</body>
+
+</html>

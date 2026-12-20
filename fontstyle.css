@@ -1,0 +1,71 @@
+#custom-style1 {
+    /* Font family and core font settings */
+    font-family: "Roboto", Arial, sans-serif;
+    font-size: 1.125rem;
+    font-weight: 400;
+    font-style: normal;
+    font-variant: normal;
+    font-stretch: normal;
+    line-height: 1.7;
+
+    /* Additional font rendering controls */
+    font-kerning: normal;
+    font-optical-sizing: auto;
+    font-variant-ligatures: common-ligatures;
+    font-feature-settings: normal;
+    font-synthesis: auto;
+
+    /* Text layout and decoration */
+    color: #333;
+    text-align: left;
+    text-indent: 1.5em;
+    text-transform: none;
+    text-decoration: none;
+    text-shadow: 0 1px 1px rgb(0 0 0 / 10%);
+    letter-spacing: 0.02em;
+    word-spacing: 0.08em;
+    hyphens: auto;
+    overflow-wrap: break-word;
+    text-wrap: pretty;
+
+    /* Paragraph appearance */
+    background-color: #f0f0f0;
+    padding: 1rem;
+    margin: 1rem;
+    border-left: 4px solid #4b74c8;
+    border-radius: 0.25rem;
+}
+#custom-style2 {
+    width: 200px;
+    background-color: #f0f0f0;
+    padding: 20px;
+    border-radius: 20px;
+    text-align: left;
+    text-indent: 1.5em;
+    word-spacing: 0.08em;
+    letter-spacing: 0.02em;
+    
+}
+ol{
+    list-style-type: upper-alpha;
+    list-style-position: inside;
+    background-color:blueviolet;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+ol li{
+    margin: 20px 0;
+    color: blueviolet;
+
+    padding: 5px;
+    background-color: #f0f0f0;
+    border-radius: 12px;
+    box-shadow: 4px 4px 8px rgba(133, 225, 12, 0.8);
+    padding: 10px;
+}
+li ::marker{
+    color: green;
+    font-size: 40px;
+
+}
